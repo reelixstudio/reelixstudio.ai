@@ -61,7 +61,7 @@ const EN: WorksLang = {
     hint: 'Keep scrolling',
     awardsLabel: 'Awards',
     visitLabel: 'Open',
-    detailPlaceholder: 'Danney: one or two lines about this.',
+    detailPlaceholder: 'Every week I run sessions where people bring an idea and leave with a film.',
     phImageLabel: 'Picture or clip',
     phButtonLabel: 'Link',
     countLabel: (n: number) => `${n} pieces`,

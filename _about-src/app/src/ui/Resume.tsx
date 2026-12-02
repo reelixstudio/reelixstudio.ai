@@ -20,15 +20,15 @@ interface ResumeEntry {
   groups?: ResumeGroup[]
 }
 // Reelix: one entry per sticker on the figure, in the same order as focus-1…focus-6.
-// No dates yet: Danney fills them in. Each "points" line is his to rewrite.
+// Lines picked by Danney 2026-12-02 (he chose to name Paramount+). No dates yet.
 const EN_RESUME = {
   title: 'Résumé',
   entries: [
-    { period: 'Self-taught', place: 'Developer → Paramount+', role: 'Taught myself to code, then shipped at Paramount+', points: ['Danney: one line on what you built there.'] },
-    { period: 'Design', place: 'Designer', role: 'The eye before the camera', points: ['Danney: one line on your design work.'] },
-    { period: 'Business', place: 'Business owner', role: 'Running my own company', points: ['Danney: name and one line.'] },
-    { period: 'Teaching', place: 'Coach · Lyceum', role: 'Coaching people to make with AI', points: ['Danney: one line on what you coach.'] },
-    { period: 'On air', place: 'Higgsfield podcast', role: 'Talking AI filmmaking', points: ['Danney: one line, plus a link.'] },
+    { period: 'Self-taught', place: 'Developer → Paramount+', role: 'Taught myself to code, then shipped at Paramount+', points: ['Taught myself to code at night, and now I build for millions of viewers at Paramount+.'] },
+    { period: 'Design', place: 'Designer', role: 'The eye before the camera', points: ['Designed apps and brands before I ever picked up a camera, so every frame starts as a layout.'] },
+    { period: 'Business', place: 'Business owner · Reelix Studio LLC', role: 'Running my own company', points: ['Started Reelix Studio LLC to make films and the tools to make them.'] },
+    { period: 'Teaching', place: 'Coach · Lyceum', role: 'Coaching people to make with AI', points: ['Every week I run sessions where people bring an idea and leave with a film.'] },
+    { period: 'On air', place: 'Higgsfield podcast', role: 'Talking AI filmmaking', points: ['Went on the Higgsfield podcast to talk about making films with AI and my kids.'] },
     { period: 'Now', place: 'Reelix Studio', role: 'Founder · AI visual staging director', points: ['Films made with AI, and the room I built to make them in.'],
       groups: [
         { heading: 'Open the Room', link: 'https://room.reelixstudio.ai', sub: 'room.reelixstudio.ai' },
