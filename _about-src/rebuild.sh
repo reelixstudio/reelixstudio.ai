@@ -1,5 +1,5 @@
 #!/bin/zsh
-# Rebuild reelixstudio.ai/about from this folder. Run from the repo root: ./_about-src/rebuild.sh
+# Rebuild reelixstudio.ai/danneytee from this folder. Run from the repo root: ./_about-src/rebuild.sh
 # Optional first step after editing the figure in Blender: export blend/danney-figure.blend to blend/me-raw.glb
 # (glTF, "force sampling" on), then this script shrinks it and renames the camera clip to CameraAction.
 set -e
@@ -16,4 +16,4 @@ open(sys.argv[2],'wb').write(struct.pack('<III',0x46546C67,2,20+len(js)+len(rest
 PY
 fi
 cd "$R/_about-src/app" && npm install --silent && npx vite build --outDir dist >/dev/null
-rm -rf "$R/about" && cp -R "$R/_about-src/app/dist" "$R/about" && du -sh "$R/about"
+rm -rf "$R/danneytee" && cp -R "$R/_about-src/app/dist" "$R/danneytee" && du -sh "$R/danneytee"
