@@ -168,3 +168,16 @@ main{transition:opacity .18s}main.swapping{opacity:.25}
 /* hero: one even gap above the title, between title and box, and box and film */
 .hero2{padding:var(--x6) 0 var(--x12)!important;gap:var(--x6)!important}.hero2 .fcard{margin-top:0}
 @media (max-width:640px){.hero2{padding-top:var(--x4)!important;gap:var(--x4)!important}}
+
+/* the real crew: a polaroid of Danney and his boys taped to the waitlist ticket, opens /danneytee */
+.pass{position:relative}
+.crew{position:absolute;right:-34px;top:-78px;z-index:3;width:150px;background:#fff;padding:7px 7px 0;border-radius:3px;box-shadow:0 12px 28px #000b;transform:rotate(7deg);transition:transform .3s cubic-bezier(.3,1.6,.5,1)}
+.crew:hover,.crew:focus-visible{transform:rotate(-2deg) scale(1.06)}
+.crew:before{content:"";position:absolute;left:50%;top:-10px;width:56px;height:20px;transform:translateX(-50%) rotate(-3deg);background:#d4ff3dcc}
+.crew img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover}
+.crew span,.crew-note{font-family:Caveat,cursive;font-weight:700}
+.crew span{display:block;color:#222;font-size:20px;text-align:center;padding:2px 0 5px}
+.crew-note{position:absolute;right:130px;top:-70px;z-index:3;text-align:right;font-size:22px;line-height:1.05;color:var(--ink);pointer-events:none}
+.crew-note small{display:inline-block;font:600 12px -apple-system,Helvetica,sans-serif;letter-spacing:0;text-transform:none;color:#121212;background:var(--volt);border-radius:20px;padding:3px 10px;margin-top:4px}
+@media (max-width:640px){.crew{width:84px;right:-8px;top:-92px;padding:5px 5px 0}.crew span{font-size:13px}.crew-note{display:none}}
+@media (prefers-reduced-motion:reduce){.crew{transition:none}}
