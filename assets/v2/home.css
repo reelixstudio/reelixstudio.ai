@@ -168,3 +168,13 @@ main{transition:opacity .18s}main.swapping{opacity:.25}
 /* hero: one even gap above the title, between title and box, and box and film */
 .hero2{padding:var(--x6) 0 var(--x12)!important;gap:var(--x6)!important}.hero2 .fcard{margin-top:0}
 @media (max-width:640px){.hero2{padding-top:var(--x4)!important;gap:var(--x4)!important}}
+
+/* the real crew: a polaroid of Danney and his boys stuck on the corner of the hero film, opens /danneytee */
+.hero2 .fcard{overflow:visible}.hero2 .fcard>video{border-radius:inherit}
+.crew{position:absolute;right:-14px;top:-30px;z-index:4;width:128px;background:#fff;padding:7px 7px 0;border-radius:3px;box-shadow:0 12px 28px #000b;transform:rotate(6deg);transition:transform .3s cubic-bezier(.3,1.6,.5,1)}
+.crew:hover,.crew:focus-visible{transform:rotate(-2deg) scale(1.06)}
+.crew:before{content:"";position:absolute;left:50%;top:-10px;width:52px;height:18px;transform:translateX(-50%) rotate(-3deg);background:#d4ff3dcc}
+.crew img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover}
+.crew span{display:block;font-family:Caveat,cursive;font-weight:700;color:#222;font-size:17px;text-align:center;padding:2px 0 5px}
+@media (max-width:640px){.crew{width:80px;right:-6px;top:-14px;padding:5px 5px 0}.crew span{font-size:12px}.crew:before{width:40px;height:14px;top:-8px}}
+@media (prefers-reduced-motion:reduce){.crew{transition:none}}
