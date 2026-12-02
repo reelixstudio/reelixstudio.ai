@@ -169,15 +169,12 @@ main{transition:opacity .18s}main.swapping{opacity:.25}
 .hero2{padding:var(--x6) 0 var(--x12)!important;gap:var(--x6)!important}.hero2 .fcard{margin-top:0}
 @media (max-width:640px){.hero2{padding-top:var(--x4)!important;gap:var(--x4)!important}}
 
-/* the real crew: a polaroid of Danney and his boys above the footer, opens /danneytee */
-.crew-wrap{display:flex;justify-content:center;align-items:center;gap:var(--x2);padding:var(--x6) var(--x2) var(--x8)}
-.crew{display:block;width:230px;background:#fff;padding:10px 10px 0;border-radius:4px;box-shadow:0 14px 30px #000a;transform:rotate(4deg);transition:transform .3s cubic-bezier(.3,1.6,.5,1)}
-.crew:hover,.crew:focus-visible{transform:rotate(-2deg) scale(1.05)}
+/* the real crew: a polaroid of Danney and his boys stuck on the corner of the hero film, opens /danneytee */
+.hero2 .fcard{overflow:visible}.hero2 .fcard>video{border-radius:inherit}
+.crew{position:absolute;right:-14px;top:-30px;z-index:4;width:128px;background:#fff;padding:7px 7px 0;border-radius:3px;box-shadow:0 12px 28px #000b;transform:rotate(6deg);transition:transform .3s cubic-bezier(.3,1.6,.5,1)}
+.crew:hover,.crew:focus-visible{transform:rotate(-2deg) scale(1.06)}
+.crew:before{content:"";position:absolute;left:50%;top:-10px;width:52px;height:18px;transform:translateX(-50%) rotate(-3deg);background:#d4ff3dcc}
 .crew img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover}
-.crew span,.crew-note{font-family:Caveat,cursive;font-weight:700}
-.crew span{display:block;color:#222;font-size:26px;text-align:center;padding:4px 0 8px}
-.crew-note{font-size:28px;line-height:1.05;color:var(--ink);text-align:right;max-width:220px}
-.crew-note svg{display:block;margin:6px 0 0 auto}
-.crew-note small{display:inline-block;font:600 13px -apple-system,Helvetica,sans-serif;letter-spacing:0;text-transform:none;color:#121212;background:var(--volt);border-radius:20px;padding:4px 12px;margin-top:4px}
-@media (max-width:640px){.crew{width:170px}.crew span{font-size:21px}.crew-note{font-size:22px;max-width:130px}}
+.crew span{display:block;font-family:Caveat,cursive;font-weight:700;color:#222;font-size:17px;text-align:center;padding:2px 0 5px}
+@media (max-width:640px){.crew{width:80px;right:-6px;top:-14px;padding:5px 5px 0}.crew span{font-size:12px}.crew:before{width:40px;height:14px;top:-8px}}
 @media (prefers-reduced-motion:reduce){.crew{transition:none}}
