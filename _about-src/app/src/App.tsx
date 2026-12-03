@@ -167,10 +167,12 @@ export default function App() {
           <span className="hm-name">Danney</span>
           <span>AI Visual Staging Director</span>
         </div>
-        <div className="hero-meta hm-tr">Reelix Studio — 2026</div>
         <div className="hero-meta hm-bl">Film · Design · Code</div>
         <div className="hero-meta hm-right">@danney.imagines</div>
       </motion.div>
+
+      {/* Reelix: a way back to the studio, always in the top-right corner */}
+      <a className="studio-link" href="https://reelixstudio.ai/">Reelix Studio <span aria-hidden="true">↗</span></a>
 
       {/* 全屏胶片噪点蒙层（multiply 混合） */}
       <NoiseOverlay />

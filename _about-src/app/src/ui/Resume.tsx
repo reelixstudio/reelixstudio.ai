@@ -31,6 +31,7 @@ const EN_RESUME = {
     { period: 'On air', place: 'Higgsfield podcast', role: 'Talking AI filmmaking', points: ['Went on the Higgsfield podcast to talk about making films with AI and my kids.'] },
     { period: 'Now', place: 'Reelix Studio', role: 'Founder · AI visual staging director', points: ['Films made with AI, and the room I built to make them in.'],
       groups: [
+        { heading: 'Reelix Studio', link: 'https://reelixstudio.ai/', sub: 'reelixstudio.ai' },
         { heading: 'Open the Room', link: 'https://room.reelixstudio.ai', sub: 'room.reelixstudio.ai' },
         { heading: 'YouTube', link: 'https://www.youtube.com/@danney.imagines', sub: '@danney.imagines' },
         { heading: 'Email', link: 'mailto:hi@reelixstudio.ai', sub: 'hi@reelixstudio.ai' },
