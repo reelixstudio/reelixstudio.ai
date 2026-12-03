@@ -5,7 +5,7 @@ role: Visual director
 tags: [Hello America, LED wall, YouTube]
 link: https://www.youtube.com/watch?v=-HiJLMo3HfQ
 ---
-Danney: one or two lines about directing the visuals.
+My sister and I directed the visuals for Hello America, AI art on a 110-ft LED wall behind singers like Đức Phúc.
 
 ![](works/staging/dp-thumb.jpg)
 

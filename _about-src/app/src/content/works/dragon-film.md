@@ -5,7 +5,7 @@ role: Made with my kids
 tags: [Film, Behind the scenes, YouTube]
 link: https://www.youtube.com/watch?v=3Cq2kKzbn_s
 ---
-Danney: one or two lines about making it with the kids.
+This is how I learned AI film: weekends making goofy movies with my boys. This one has a dragon.
 
 ![](bg/f271.5.jpg)
 
