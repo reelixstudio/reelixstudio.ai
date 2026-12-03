@@ -137,6 +137,7 @@ footer>span:last-child{flex-basis:100%;padding-top:4px}
 
 /* 8 · the dock: from the first screen on, hidden while the waitlist is on screen */
 .ph-dock[hidden]{display:none}
-.ph-dock[hidden].on{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:30;gap:8px;padding:10px var(--gut) max(10px,env(safe-area-inset-bottom,0px));background:linear-gradient(#0a0a0a00,#0a0a0af2 30%)}
+.ph-dock[hidden].on{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:30;gap:8px;padding:24px var(--gut) max(10px,env(safe-area-inset-bottom,0px));background:linear-gradient(#0a0a0a00,#0a0a0a 20px)} /* fades in above the buttons, solid behind them */
 .ph-dock .btn{flex:1;height:48px;border-radius:999px}
+.ph-dock .btn.ghost{background:#1b1b1b} /* solid, so the page never reads through it */
 @media (max-width:420px){.hero2 .fcard{aspect-ratio:4/3}}
