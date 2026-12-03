@@ -6,11 +6,11 @@
   const ROOMU = "https://room.reelixstudio.ai/";
   const make = (html) => { const t = document.createElement("template"); t.innerHTML = html.trim(); return t.content.firstElementChild; };
 
-  // 1 · header: one row. Open the Room and the rest go in the menu; Film / Real estate moves above the headline.
+  // 1 · header: REELIX and a menu. Join the waitlist, Open the Room and the rest go in the menu; Film / Real estate moves above the headline.
   const top = document.querySelector(".top");
   const menuBtn = make(`<button class="ph ph-menu" hidden aria-label="Menu" aria-expanded="false" aria-controls="phnav">☰</button>`);
   const nav = make(`<nav class="ph ph-nav" id="phnav" hidden aria-label="Menu">
-    <a href="${ROOMU}" data-room>Open the Room</a><a href="danneytee/">Danney Tee</a><a href="mailto:hi@reelixstudio.ai">Contact</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></nav>`);
+    <a href="#line">Join the waitlist</a><a href="${ROOMU}" data-room>Open the Room</a><a href="danneytee/">Danney Tee</a><a href="mailto:hi@reelixstudio.ai">Contact</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></nav>`);
   top.append(menuBtn, nav);
   const setMenu = (open) => { top.classList.toggle("ph-open", open); menuBtn.setAttribute("aria-expanded", String(open)); menuBtn.textContent = open ? "✕" : "☰"; };
   menuBtn.addEventListener("click", () => setMenu(!top.classList.contains("ph-open")));
@@ -60,12 +60,9 @@
   const mo = new MutationObserver(run);
   ["#ovab", "#teamw", "#bk"].forEach((s) => { const el = document.querySelector(s); if (el) mo.observe(el, { childList: true }); });
 
-  // 8 · after the hero scrolls away, a dock with Open the Room + Join the waitlist; hidden while the waitlist is on screen.
+  // 8 · a dock with Open the Room + Join the waitlist from the first screen on (the header no longer has the button);
+  //     hidden while the waitlist itself is on screen.
   const dock = make(`<div class="ph ph-dock" hidden><a class="btn ghost" href="${ROOMU}" data-room>Open the Room</a><a class="btn volt" href="#line">Join the waitlist</a></div>`);
-  document.body.append(dock);
-  const seen = { hero: true, line: false };
-  new IntersectionObserver((E) => { E.forEach((x) => (seen[x.target.id] = x.isIntersecting)); dock.classList.toggle("on", !seen.hero && !seen.line); })
-    .observe(document.querySelector("#hero"));
-  new IntersectionObserver((E) => { E.forEach((x) => (seen[x.target.id] = x.isIntersecting)); dock.classList.toggle("on", !seen.hero && !seen.line); })
-    .observe(document.querySelector("#line"));
+  document.body.append(dock); dock.classList.add("on");
+  new IntersectionObserver((E) => E.forEach((x) => dock.classList.toggle("on", !x.isIntersecting))).observe(document.querySelector("#line"));
 })();

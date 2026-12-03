@@ -4,11 +4,11 @@
 /* the pieces phone.js adds are [hidden] everywhere else; here they show */
 .ph[hidden]{display:block}
 
-/* 1 · header: one row, 56 px: REELIX · Join the waitlist · menu */
+/* 1 · header: one row, 56 px: REELIX on the left, the menu on the right. Join the waitlist lives in the dock and the menu
+   (Danney 2026-12-02: "we dont have to display join the waitlist on top since we have it bottom"). */
 .top{flex-wrap:nowrap;height:56px;padding:0 var(--gut);gap:8px;row-gap:0}
-.top .gswap,.top .beta,.top .btn.ghost,.top .grow{display:none}
+.top .gswap,.top .beta,.top .btn.ghost,.top .btn.volt,.top .grow{display:none}
 .top .logo{flex:1;display:flex;align-items:center;min-height:44px;letter-spacing:.3em}
-.top .btn.volt{height:44px;padding:0 16px;font-size:14px;border-radius:999px}
 .ph-menu[hidden]{display:grid;place-items:center;flex:none;width:44px;height:44px;border-radius:50%;background:var(--s2);border:1px solid var(--l2);color:var(--ink);font-size:17px}
 .ph-nav[hidden]{display:none}
 .top.ph-open .ph-nav[hidden]{display:grid;position:absolute;top:56px;right:var(--gut);min-width:220px;padding:6px;background:var(--s1);border:1px solid var(--l2);border-radius:16px;box-shadow:0 16px 40px #000c}
@@ -135,8 +135,9 @@ footer .grow{display:none}
 footer a{display:inline-flex;align-items:center;min-height:44px;padding:0 4px;margin:0 -4px}
 footer>span:last-child{flex-basis:100%;padding-top:4px}
 
-/* 8 · the dock: after the hero, hidden while the waitlist is on screen */
+/* 8 · the dock: from the first screen on, hidden while the waitlist is on screen */
 .ph-dock[hidden]{display:none}
-.ph-dock[hidden].on{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:30;gap:8px;padding:10px var(--gut) max(10px,env(safe-area-inset-bottom,0px));background:linear-gradient(#0a0a0a00,#0a0a0af2 30%)}
+.ph-dock[hidden].on{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:30;gap:8px;padding:24px var(--gut) max(10px,env(safe-area-inset-bottom,0px));background:linear-gradient(#0a0a0a00,#0a0a0a 20px)} /* fades in above the buttons, solid behind them */
 .ph-dock .btn{flex:1;height:48px;border-radius:999px}
+.ph-dock .btn.ghost{background:#1b1b1b} /* solid, so the page never reads through it */
 @media (max-width:420px){.hero2 .fcard{aspect-ratio:4/3}}
